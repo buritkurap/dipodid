@@ -1,0 +1,25 @@
+{
+    "name": "James Dillon",
+    "age": 56,
+    "address": {
+        "street": "Bobby Fort",
+        "city": "North Jennachester",
+        "state": "Connecticut",
+        "zip": "86902"
+    },
+    "contact": {
+        "phone": "233-436-1388x6391",
+        "servicePhone": "800187368"
+    },
+    "birthday": "1969-06-01",
+    "ip": "161.98.75.215",
+    "foo": "bar",
+    "profile": {
+        "about": "Think others sport left pass language street. Offer wall some significant piece wind. Three want either next knowledge animal somebody near.",
+        "bio": "Will among popular action push lose. Including color anything trip say. In somebody include. Certainly history thousand leg pick upon series."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
