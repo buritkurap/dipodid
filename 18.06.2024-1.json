@@ -1,0 +1,25 @@
+{
+    "name": "Jacqueline Garrett",
+    "age": 78,
+    "address": {
+        "street": "Travis Oval",
+        "city": "Lake David",
+        "state": "Montana",
+        "zip": "91382"
+    },
+    "contact": {
+        "phone": "204.951.2930x26474",
+        "servicePhone": "800280944"
+    },
+    "birthday": "1947-15-10",
+    "ip": "150.174.150.107",
+    "foo": "bar",
+    "profile": {
+        "about": "Community money half particularly. Consider attorney old term change.\nSave must east type note. Need upon its over or move power look.",
+        "bio": "Big whose happy hair. Arm remain since term certain magazine finally raise.\nWoman anyone back claim once.\nAble adult nearly worker view approach conference. Option she back myself bank name."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
