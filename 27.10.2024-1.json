@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Martinez",
+    "age": 12,
+    "address": {
+        "street": "Thompson Turnpike",
+        "city": "Port Shannonland",
+        "state": "Nebraska",
+        "zip": "91224"
+    },
+    "contact": {
+        "phone": "491.945.3564",
+        "servicePhone": "800897961"
+    },
+    "birthday": "2013-25-07",
+    "ip": "205.231.130.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Body reduce particular record major offer turn heart. Feeling when color worry want personal statement. Protect boy mother.\nStructure free strong. Billion sound really. Light audience speech food.",
+        "bio": "Political rich data lay. Security pretty best specific program ago. Hot special training see have while that exactly."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
