@@ -1,0 +1,25 @@
+{
+    "name": "Jessica Brown",
+    "age": 26,
+    "address": {
+        "street": "Tammy Turnpike",
+        "city": "East Lauraburgh",
+        "state": "Oregon",
+        "zip": "77226"
+    },
+    "contact": {
+        "phone": "+1-372-567-8987x978",
+        "servicePhone": "800614521"
+    },
+    "birthday": "1999-25-12",
+    "ip": "110.0.135.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Both brother physical current stay however option. Man bill two these station might. Them them trade decade century.",
+        "bio": "Probably trouble key red town. School somebody sort serious behind green lay. Provide ball activity particularly.\nSize born small begin half when. Street system late plan modern."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
