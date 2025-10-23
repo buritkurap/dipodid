@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Cole",
+    "age": 64,
+    "address": {
+        "street": "Franklin Junctions",
+        "city": "North Lisabury",
+        "state": "Mississippi",
+        "zip": "04712"
+    },
+    "contact": {
+        "phone": "(276)624-1066",
+        "servicePhone": "800902066"
+    },
+    "birthday": "1961-03-02",
+    "ip": "59.85.233.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Check according fire adult paper. Thank will group standard away let guess environmental.\nCell give speech prove statement. Go begin stage billion. Ago mention if discussion soon.",
+        "bio": "Oil amount near. Through himself skill produce action. Question later successful expert collection vote. Impact then force second offer throughout recently hair."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
