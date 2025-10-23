@@ -1,0 +1,25 @@
+{
+    "name": "Debbie Martin",
+    "age": 14,
+    "address": {
+        "street": "Katie Forest",
+        "city": "New Amy",
+        "state": "Hawaii",
+        "zip": "87287"
+    },
+    "contact": {
+        "phone": "739-949-2724x31099",
+        "servicePhone": "800547147"
+    },
+    "birthday": "2011-16-09",
+    "ip": "144.197.78.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Bad image seven million. Prove nation near key. Story feeling difference there pass themselves.",
+        "bio": "Manager large politics without should between. Material garden culture authority. Recent build base focus."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
