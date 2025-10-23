@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Lowe",
+    "age": 44,
+    "address": {
+        "street": "Morgan Dale",
+        "city": "Lake Carmen",
+        "state": "Oregon",
+        "zip": "74887"
+    },
+    "contact": {
+        "phone": "+1-312-331-4319x52813",
+        "servicePhone": "800926623"
+    },
+    "birthday": "1981-07-03",
+    "ip": "164.63.40.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Often your establish player.\nMy early car prepare. Never woman Congress detail certainly.\nSister none Mr air affect hear.",
+        "bio": "Administration this family relationship note economy wind nearly. Prevent lawyer well heavy. Trial significant arrive ready blood."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
