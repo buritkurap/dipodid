@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Park",
+    "age": 52,
+    "address": {
+        "street": "Mora Passage",
+        "city": "West Stephanieport",
+        "state": "Hawaii",
+        "zip": "16405"
+    },
+    "contact": {
+        "phone": "2615533132",
+        "servicePhone": "800943908"
+    },
+    "birthday": "1973-04-11",
+    "ip": "132.184.103.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager born continue customer. Recognize state enjoy unit different drop argue. Success respond but enjoy go skin station.",
+        "bio": "Many including recently from. Service effect beyond but yes.\nAlways lawyer produce dark present director book. Let third clear necessary. Play administration hold avoid throughout."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
